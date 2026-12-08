@@ -45,16 +45,31 @@ Top casual stations show the geography. Navy Pier leads with 50,894 casual rides
 
 ![Top 10 start stations for casual riders](charts/top_casual_stations.png)
 
+## When does membership pay off?
+
+At Divvy's standard rates, a 40-minute classic-bike ride costs $9 as a Single Ride. The $143.90 annual membership covers the first 45 minutes of each classic-bike ride. At 15 rides of 40 minutes, Single Rides total $135. At 16, they total $144 and membership costs $0.10 less.
+
+| Billed minutes per ride | Annual rides to break even |
+| --- | --- |
+| 10 | 48 |
+| 20 | 29 |
+| 40 | 16 |
+| 45 | 15 |
+
+Run `python membership.py 10 20 40 45` to reproduce the table or pass your own billed durations. The calculator divides the annual fee by the per-ride savings and rounds up to a whole ride. For rides over 45 minutes it charges the member $0.20 per additional minute.
+
+Each scenario assumes rides of equal length and the standard $1 unlock and $0.20 per billed minute. Prices were checked on December 8, 2026. The comparison covers classic bikes and excludes taxes, promotions, waived unlocks, and day passes. [Divvy pricing](https://divvybikes.com/pricing)
+
 ## Act
 
 My three recommendations target the casual riders whose habits already look expensive per ride.
 
-1. Put the membership pitch where casuals already ride: the lakefront corridor on summer weekends. I would place kiosks or staffed tents at Navy Pier, Millennium Park, and the museum campus from May through August weekends, when casual volume and the duration gap both peak. The message follows directly from the numbers: when Saturday rides average more than 20 minutes, a membership beats paying per ride.
+1. Put the membership pitch where casuals already ride: the lakefront corridor on summer weekends. I would place kiosks or staffed tents at Navy Pier, Millennium Park, and the museum campus from May through August weekends, when casual volume and the duration gap both peak. For 20-minute classic-bike rides, the standard annual plan breaks even at 29 rides.
 
-2. Aim a conversion offer at long-ride classic-bike casuals. They average nearly 40 minutes a ride, so I would show them the break-even math directly and pair it with a first-month trial that starts on the day they ride rather than the day they sign up. This group already rides long enough that membership pays; they only pay like tourists today.
+2. Aim a conversion offer at long-ride classic-bike casuals. Their rides average nearly 40 minutes, so I would show the threshold of 16 such rides per year and pair it with a first-month trial that starts on the day they ride. The trip data describe ride lengths. Riders can use their own annual frequency to judge the offer.
 
 3. Convert summer casuals before winter takes them away. Casual share falls from 41% in July to 20% by December, so I would run the membership push in September and October at the same lakefront stations while summer riders are still around. Members keep riding through winter at about 115,000 rides a month, which is the strongest proof that the membership habit sticks once it forms.
 
 ## What I'd do differently
 
-I would add price data earlier. I can show that long casual rides would benefit from membership, but without the per-ride price and the annual fee I cannot compute the true break-even ride count, so my pitch math stays directional. I would also validate the station story with a map check, since station names alone cannot prove tourist intent. Given more time I would join weather data to separate the temperature effect from the calendar effect in the summer spike, and I would build the Tableau dashboard first so stakeholders could filter the patterns themselves before I locked the recommendations.
+I would compare mixed-duration ride patterns and day passes next. I would also validate the station story with a map check, since station names alone cannot prove tourist intent. Given more time I would join weather data to separate the temperature effect from the calendar effect in the summer spike, and I would build the Tableau dashboard first so stakeholders could filter the patterns themselves before I locked the recommendations.

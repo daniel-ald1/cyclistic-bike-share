@@ -1,4 +1,4 @@
--- cleaning.sql — Cyclistic capstone: combine + clean 12 months of Divvy trips.
+-- Cyclistic capstone: combine and clean 12 months of Divvy trips.
 --
 -- ONE REPRODUCIBLE PATH: run from the repo root with
 --     python sql/build_clean.py

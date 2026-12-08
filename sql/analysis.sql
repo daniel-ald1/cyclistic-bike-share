@@ -1,4 +1,4 @@
--- analysis.sql — Cyclistic capstone: how do casual riders differ from members?
+-- Cyclistic capstone: how do casual riders differ from members?
 --
 -- Run from the repo root (paths below are relative), e.g.
 --     python -c "import duckdb; print(duckdb.connect().execute(open('sql/analysis.sql').read()).fetchdf())"
